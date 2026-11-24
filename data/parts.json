@@ -1,0 +1,83 @@
+{
+ "parts": {
+  "30-zakony-2015.json": {
+   "acts": [
+    "zakony-2015"
+   ],
+   "sha256": "28cd8a6527138f37d251e9e3e1af01309d8bec76a7a380ff72b96aae015a43d0"
+  },
+  "30-zakony-2016.json": {
+   "acts": [
+    "zakony-2016"
+   ],
+   "sha256": "0f4b9e6600ad269db5b3813515fe74523b53acbe439b2e14e01bdf55e9d597d1"
+  },
+  "30-zakony-2017.json": {
+   "acts": [
+    "zakony-2017"
+   ],
+   "sha256": "a3accec34999185a2ae697db43b19c3305e298d7682934ab439ff62a8f5d7167"
+  },
+  "30-zakony-2018.json": {
+   "acts": [
+    "zakony-2018"
+   ],
+   "sha256": "cc30cc593d7da499380362e2579a530dd9bf47486fdcf2221eb99eed65824d1c"
+  },
+  "30-zakony-2019.json": {
+   "acts": [
+    "zakony-2019"
+   ],
+   "sha256": "8110bae1f7ccef62e0e0978e33766cc0b8f69f6317cb3a0cf590f5329d40e300"
+  },
+  "30-zakony-2020.json": {
+   "acts": [
+    "zakony-2020"
+   ],
+   "sha256": "b7ab576bcfe04649413b9ef4fa2c079830b52b4937d87bf6b4985b01725256d1"
+  },
+  "30-zakony-2021.json": {
+   "acts": [
+    "zakony-2021"
+   ],
+   "sha256": "7c548749dc56ef0b474b450f8aad64591e176c221a3f98a89301eff052ad0325"
+  },
+  "30-zakony-2022.json": {
+   "acts": [
+    "zakony-2022"
+   ],
+   "sha256": "f96c6174765b59c919a0293b0ac8ec59c6335e1ae291d9a4a7e13ec2188f21d4"
+  },
+  "30-zakony-2023.json": {
+   "acts": [
+    "zakony-2023"
+   ],
+   "sha256": "f3d851b16709fe81e8fcd44f51055fa9a433f65d50abfe92f5446f103b0b2c8e"
+  },
+  "30-zakony-2024.json": {
+   "acts": [
+    "zakony-2024"
+   ],
+   "sha256": "6c59fd3c516fb2c453328e30dc6ab94e6bff26ba4597f513f179051cf631b170"
+  },
+  "30-zakony-2025.json": {
+   "acts": [
+    "zakony-2025"
+   ],
+   "sha256": "b652d0a04fbfe12a53ec24553d74e729c7eb0ff4844f4f38bcd90b09b85cbe63"
+  },
+  "30-zakony-2026.json": {
+   "acts": [
+    "zakony-2026"
+   ],
+   "sha256": "202213e418d1b2ab0dc70759898ef710b85c46efafc9234fa440dafea6979c40"
+  },
+  "95-watch-20261124-001.json": {
+   "acts": [
+    "zakony-2026"
+   ],
+   "sha256": "2a3b3f0f54e83a168cec78eb19abb8c2709347e3196aff343c7b14b8b482a8e7"
+  }
+ },
+ "schema": 1
+}
