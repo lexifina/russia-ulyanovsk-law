@@ -1,0 +1,104 @@
+{
+ "generated": "2026-11-24T15:01:58Z",
+ "latest": {
+  "pravo-ulyanovsk|russia/ulyanovsk/acts": {
+   "attempt": 1,
+   "audit": {
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 2,
+    "match_old": 0,
+    "method": "each sampled entry's own record on the portal (/api/Document?eoNumber=...), its title, number and date signed against the listing's",
+    "sampled": 2
+   },
+   "census": {
+    "checked": 2004,
+    "current": 1993,
+    "gone": 0,
+    "held": 1993,
+    "newest_in_repo": "2026-10-30",
+    "pending": 11,
+    "repo": 1993,
+    "source_in_scope": 2004
+   },
+   "check_id": "ru-pravo-ulyanovsk-20261124T150014Z",
+   "commits": {
+    "count": 3,
+    "from": "8686fddf713704afdba621735b5672f996ad25f8",
+    "to": "31db4e37d06eeecd2c1fb795aeb0af087c0a5f11"
+   },
+   "corpus": "russia/ulyanovsk/acts",
+   "error": null,
+   "finished": "2026-11-24T15:01:57Z",
+   "flags": [],
+   "gap": 0,
+   "note": "publication.pravo.gov.ru, block region73: 2004 law-type documents listed (every page read); 1993 held here; 11 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
+   "published": {
+    "added": [
+     "7300202611020001",
+     "7300202611020003",
+     "7300202611020005",
+     "7300202611020006",
+     "7300202611020007",
+     "7300202611020008",
+     "7300202611170001",
+     "7300202611170002",
+     "7300202611170004",
+     "7300202611170007",
+     "7300202611170008"
+    ],
+    "changed": [],
+    "removed": []
+   },
+   "requests": 14,
+   "runner": "lawwatch russia (65e3dde363)",
+   "schema": "lexifina-check/1",
+   "seen": {
+    "added": [
+     "7300202611020001",
+     "7300202611020003",
+     "7300202611020005",
+     "7300202611020006",
+     "7300202611020007",
+     "7300202611020008",
+     "7300202611170001",
+     "7300202611170002",
+     "7300202611170004",
+     "7300202611170007",
+     "7300202611170008"
+    ],
+    "changed": [],
+    "removed": []
+   },
+   "snapshot": "2004 law-type documents in block region73; newest published 2026-11-17",
+   "source": "pravo-ulyanovsk",
+   "started": "2026-11-24T15:00:14Z",
+   "unexplained": 0,
+   "update": {
+    "append": {
+     "commits": 2,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261124-001.json"
+    ]
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "held": 12,
+    "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
+    "ok": true,
+    "swept": 12,
+    "versions_checked": 242,
+    "versions_differ": 0
+   }
+  }
+ },
+ "schema": "lexifina-check/1"
+}

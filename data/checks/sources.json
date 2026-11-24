@@ -1,0 +1,29 @@
+{
+ "sources": [
+  {
+   "id": "pravo-ulyanovsk",
+   "kind": "legislation",
+   "name": {
+    "en": "Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)",
+    "ru": "Ulyanovsk Oblast: Официальный интернет-портал правовой информации (region73)"
+   },
+   "url": "http://publication.pravo.gov.ru/documents/block/region73",
+   "reads": {
+    "en": "every page of the subject's law-type documents (metadata API), each check",
+    "ru": "все страницы списка законов субъекта (API метаданных), при каждой проверке"
+   },
+   "folders": [
+    "zakony-<year>/"
+   ],
+   "schedule": "daily",
+   "state": "watched",
+   "corpora": [
+    "russia/ulyanovsk/acts"
+   ],
+   "interval": 3.2,
+   "repo": "russia-ulyanovsk-law",
+   "group": "pravo",
+   "tz": "Europe/Ulyanovsk"
+  }
+ ]
+}
