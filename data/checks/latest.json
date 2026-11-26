@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25T07:03:34Z",
+ "generated": "2026-11-26T06:20:50Z",
  "latest": {
   "pravo-ulyanovsk|russia/ulyanovsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2004,
     "source_in_scope": 2004
    },
-   "check_id": "ru-pravo-ulyanovsk-20261125T064743Z",
+   "check_id": "ru-pravo-ulyanovsk-20261126T060706Z",
    "commits": null,
    "corpus": "russia/ulyanovsk/acts",
    "error": null,
-   "finished": "2026-11-25T06:49:09Z",
+   "finished": "2026-11-26T06:07:55Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region73: 2004 law-type documents listed (every page read); 2004 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2004 law-type documents in block region73; newest published 2026-11-17",
    "source": "pravo-ulyanovsk",
-   "started": "2026-11-25T06:47:43Z",
+   "started": "2026-11-26T06:07:06Z",
    "unexplained": 0,
    "update": {
     "parts": []
