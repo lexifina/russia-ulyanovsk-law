@@ -1,6 +1,6 @@
 # Ulyanovsk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 16 versions, from 2026-01-23 (latest in force: 2026-11-17) · <http://publication.pravo.gov.ru/documents/block/region73>
+Законы 2026 · 17 versions, from 2026-01-23 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region73>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -37,6 +37,7 @@
 | Закон № 126-ЗО | [126-zo.md](126-zo.md) | 1 | 2026-11-17 |
 | Закон № 127-ЗО | [127-zo.md](127-zo.md) | 1 | 2026-11-17 |
 | Закон № 13-ЗО | [13-zo.md](13-zo.md) | 1 | 2026-04-01 |
+| Закон № 137-ЗО | [137-zo.md](137-zo.md) | 1 | 2026-11-30 |
 | Закон № 14-ЗО | [14-zo.md](14-zo.md) | 1 | 2026-04-01 |
 | Закон № 15-ЗО | [15-zo.md](15-zo.md) | 1 | 2026-04-01 |
 | Закон № 16-ЗО | [16-zo.md](16-zo.md) | 1 | 2026-04-01 |
