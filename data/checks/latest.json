@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:35:01Z",
+ "generated": "2026-12-02T06:19:00Z",
  "latest": {
   "pravo-ulyanovsk|russia/ulyanovsk/acts": {
    "attempt": 1,
@@ -12,31 +12,48 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2005,
-    "current": 2004,
+    "checked": 2023,
+    "current": 2005,
     "gone": 0,
-    "held": 2004,
-    "newest_in_repo": "2026-11-17",
-    "pending": 1,
-    "repo": 2004,
-    "source_in_scope": 2005
+    "held": 2005,
+    "newest_in_repo": "2026-11-30",
+    "pending": 18,
+    "repo": 2005,
+    "source_in_scope": 2023
    },
-   "check_id": "ru-pravo-ulyanovsk-20261201T061929Z",
+   "check_id": "ru-pravo-ulyanovsk-20261202T060623Z",
    "commits": {
     "count": 2,
-    "from": "53cb3ea0b126c6aba07bcca02e6d7555248e425d",
-    "to": "17468281b65f29798cd3e2e52cc304b19817c70b"
+    "from": "654e746ca436967869483222cd63dfc04b1cb103",
+    "to": "84bd7609c26978d6619536e74f37d77e48181758"
    },
    "corpus": "russia/ulyanovsk/acts",
    "error": null,
-   "finished": "2026-12-01T06:20:36Z",
+   "finished": "2026-12-02T06:07:22Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region73: 2005 law-type documents listed (every page read); 2004 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "note": "publication.pravo.gov.ru, block region73: 2023 law-type documents listed (every page read); 2005 held here; 18 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
    "outcome": "changed",
    "published": {
     "added": [
-     "7300202611300002"
+     "7300202612010002",
+     "7300202612010003",
+     "7300202612010004",
+     "7300202612010005",
+     "7300202612010006",
+     "7300202612010008",
+     "7300202612010009",
+     "7300202612010010",
+     "7300202612010011",
+     "7300202612010012",
+     "7300202612010013",
+     "7300202612010014",
+     "7300202612010015",
+     "7300202612010016",
+     "7300202612010023",
+     "7300202612010026",
+     "7300202612010027",
+     "7300202612010028"
     ],
     "changed": [],
     "removed": []
@@ -46,14 +63,31 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "7300202611300002"
+     "7300202612010002",
+     "7300202612010003",
+     "7300202612010004",
+     "7300202612010005",
+     "7300202612010006",
+     "7300202612010008",
+     "7300202612010009",
+     "7300202612010010",
+     "7300202612010011",
+     "7300202612010012",
+     "7300202612010013",
+     "7300202612010014",
+     "7300202612010015",
+     "7300202612010016",
+     "7300202612010023",
+     "7300202612010026",
+     "7300202612010027",
+     "7300202612010028"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2005 law-type documents in block region73; newest published 2026-11-30",
+   "snapshot": "2023 law-type documents in block region73; newest published 2026-12-01",
    "source": "pravo-ulyanovsk",
-   "started": "2026-12-01T06:19:29Z",
+   "started": "2026-12-02T06:06:23Z",
    "unexplained": 0,
    "update": {
     "append": {
@@ -65,7 +99,7 @@
      "new_acts": []
     },
     "parts": [
-     "95-watch-20261201-001.json"
+     "95-watch-20261202-001.json"
     ]
    },
    "verify": {
@@ -75,7 +109,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 243,
+    "versions_checked": 244,
     "versions_differ": 0
    }
   }
