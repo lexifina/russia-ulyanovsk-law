@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ulyanovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 06:07 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 14 addresses read; 18 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-03 06:04 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-02 06:07 UTC | changes found | watched |
+| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-03 06:04 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 06:03](checks/2026-12.md#ru-pravo-ulyanovsk-20261203t060341z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 06:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261202t060623z) | pravo-ulyanovsk | 14 | 18 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ulyanovsk-law/compare/654e746ca436...84bd7609c269) |
 | [2026-12-01 06:19](checks/2026-12.md#ru-pravo-ulyanovsk-20261201t061929z) | pravo-ulyanovsk | 14 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ulyanovsk-law/compare/53cb3ea0b126...17468281b65f) |
 | [2026-11-30 06:05](checks/2026-11.md#ru-pravo-ulyanovsk-20261130t060536z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
