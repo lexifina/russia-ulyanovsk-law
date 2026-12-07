@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ulyanovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-06 06:13 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-07 06:09 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-06 06:13 UTC | no change | watched |
+| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-07 06:09 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 06:08](checks/2026-12.md#ru-pravo-ulyanovsk-20261207t060857z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 06:12](checks/2026-12.md#ru-pravo-ulyanovsk-20261206t061252z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 06:24](checks/2026-12.md#ru-pravo-ulyanovsk-20261205t062452z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 06:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261204t060611z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
