@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ulyanovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:56 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 14 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:06 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-10 00:56 UTC | no change | watched |
+| [Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73)](http://publication.pravo.gov.ru/documents/block/region73) | `zakony-<year>/` | daily | 2026-12-10 00:56 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t150603z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t140608z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t130631z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t120614z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t112057z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t100556z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t090600z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:14](checks/2026-12.md#ru-pravo-ulyanovsk-20261211t051401z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:55](checks/2026-12.md#ru-pravo-ulyanovsk-20261210t005506z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 16:00](checks/2026-12.md#ru-pravo-ulyanovsk-20261209t160047z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 06:08](checks/2026-12.md#ru-pravo-ulyanovsk-20261208t060847z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
