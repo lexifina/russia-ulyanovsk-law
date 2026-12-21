@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T16:56:19Z",
+ "generated": "2026-12-21T15:12:15Z",
  "latest": {
   "pravo-ulyanovsk|russia/ulyanovsk/acts": {
-   "attempt": 4,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-ulyanovsk-20261220T165039Z",
+   "check_id": "ru-pravo-ulyanovsk-20261221T150618Z",
    "commits": null,
    "corpus": "russia/ulyanovsk/acts",
    "error": "RuntimeError: russia-ulyanovsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-20T16:50:40Z",
+   "finished": "2026-12-21T15:06:20Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-ulyanovsk",
-   "started": "2026-12-20T16:50:39Z",
+   "started": "2026-12-21T15:06:18Z",
    "unexplained": 0,
    "verify": null
   }
