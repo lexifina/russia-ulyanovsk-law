@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ulyanovsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Ulyanovsk Oblast: Official Internet Portal of Legal Information (region73): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t150602z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t140608z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t130557z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t120817z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t110558z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t100554z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t080551z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-ulyanovsk-20261229t051213z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:11](checks/2026-12.md#ru-pravo-ulyanovsk-20261226t211111z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261223t080646z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-ulyanovsk-20261223t051232z) | pravo-ulyanovsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:06](checks/2026-12.md#ru-pravo-ulyanovsk-20261202t060623z) | pravo-ulyanovsk | 14 | 18 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ulyanovsk-law/compare/654e746ca436...84bd7609c269) |
 | [2026-12-01 06:19](checks/2026-12.md#ru-pravo-ulyanovsk-20261201t061929z) | pravo-ulyanovsk | 14 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ulyanovsk-law/compare/53cb3ea0b126...17468281b65f) |
 | [2026-11-30 06:05](checks/2026-11.md#ru-pravo-ulyanovsk-20261130t060536z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:06](checks/2026-11.md#ru-pravo-ulyanovsk-20261129t060659z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:12](checks/2026-11.md#ru-pravo-ulyanovsk-20261128t061251z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 06:00](checks/2026-11.md#ru-pravo-ulyanovsk-20261127t060025z) | pravo-ulyanovsk | 14 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
